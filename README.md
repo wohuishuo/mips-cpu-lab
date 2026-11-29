@@ -1,6 +1,6 @@
 # MIPS CPU Lab · 从指令到电路
 
-**[在线演示 · 中文](https://wohuishuo.github.io/mips-cpu-lab/lab/?lang=zh) · [Interactive website · English](https://wohuishuo.github.io/mips-cpu-lab/lab/?lang=en)**
+**[在线演示 · 中文](https://wohuishuo.github.io/mips-cpu-lab/lab/?lang=zh) · [Interactive Website · English](https://wohuishuo.github.io/mips-cpu-lab/lab/?lang=en) · [English README](README.en.md)**
 
 ![从指令到电路](media/cover.png)
 
